@@ -1,0 +1,45 @@
+Loading data...
+  rows=44868  human=27371  ai=17497
+
+--- Fold 1/3 ---
+  vectorized: word=50000 char=59172 total=109172  (44.4s)
+  SGD AUC=0.99971  (0.7s)
+  MNB AUC=0.99703  (0.2s)
+/Users/danielceron/Documents/college/IA-Aplications/detectIAgeneratedText/.venv/lib/python3.11/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+  LGB AUC=0.99969 (best_iter=295)  (196.5s)
+  BLEND AUC=0.99951  fold time=241.7s
+
+--- Fold 2/3 ---
+  vectorized: word=50000 char=59161 total=109161  (45.2s)
+  SGD AUC=0.99977  (0.7s)
+  MNB AUC=0.99702  (0.2s)
+/Users/danielceron/Documents/college/IA-Aplications/detectIAgeneratedText/.venv/lib/python3.11/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+  LGB AUC=0.99959 (best_iter=315)  (291.6s)
+  BLEND AUC=0.99953  fold time=337.7s
+
+--- Fold 3/3 ---
+  vectorized: word=50000 char=59220 total=109220  (45.4s)
+  SGD AUC=0.99974  (0.7s)
+  MNB AUC=0.99721  (0.2s)
+/Users/danielceron/Documents/college/IA-Aplications/detectIAgeneratedText/.venv/lib/python3.11/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+  LGB AUC=0.99964 (best_iter=269)  (215.9s)
+  BLEND AUC=0.99951  fold time=262.1s
+
+=== CV summary ===
+  fold 1: AUC=0.99951
+  fold 2: AUC=0.99953
+  fold 3: AUC=0.99951
+  mean AUC = 0.99952  +/- 0.00001
+  OOF   AUC = 0.99951
+
+Fitting final models on FULL data for inference...
+  vectorized full: 119178 features  (44.8s)
+  SGD final fit done
+  MNB final fit done
+  LGB final fit done
+
+Saved /Users/danielceron/Documents/college/IA-Aplications/detectIAgeneratedText/models/ensemble.joblib
+Total time: 1135.5s for final fit
